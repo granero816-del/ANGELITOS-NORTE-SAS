@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Angelitos del Norte",
+  "short_name": "Angelitos",
+  "lang": "es-AR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff7dd",
+  "theme_color": "#7b0c0c",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
